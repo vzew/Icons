@@ -2,11 +2,11 @@
 
 <div align="center">
 
-![Repo Size](https://img.shields.io/github/repo-size/6hax/icons?color=8257E6\&style=for-the-badge)
-![Files](https://img.shields.io/github/directory-file-count/6hax/icons?color=8257E6\&style=for-the-badge)
+![Repo Size](https://img.shields.io/github/repo-size/vzew/icons?color=8257E6\&style=for-the-badge)
+![Files](https://img.shields.io/github/directory-file-count/vzew/icons?color=8257E6\&style=for-the-badge)
 ![License](https://img.shields.io/badge/license-Free-brightgreen?style=for-the-badge)
 ![Maintained](https://img.shields.io/badge/maintained-yes-8257E6?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/6hax/icons?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/vzew/icons?style=for-the-badge)
 
 Coleção de ícones **PNG** e **GIF**, organizados para interfaces, dashboards e projetos web.
 
@@ -334,7 +334,7 @@ function Icon({ category, name, type = 'static' }) {
 1. **Fork** este repositório
 2. **Clone** para sua máquina local:
    ```bash
-   git clone https://github.com/i1lo/Icons.git
+   git clone https://github.com/vzew/Icons.git
    cd Icons
    ```
 3. **Crie uma branch** para sua feature:
@@ -388,7 +388,7 @@ Este projeto está disponível para uso livre em projetos pessoais e comerciais.
 
 ## 🙏 Créditos
 
-- **[hax](https://github.com/iuoz)** - Criador
+- **[hax](https://github.com/vzew)** - Criador
 - **[Felipe](https://github.com/FelipeSilva72)** - Colaborador
 
 ---
