@@ -4,7 +4,7 @@
     "description": "A command-line tool for managing icons",
     "main": "dist/index.js",
     "repository": {
-        "url": "https://github.com/i1lo/Icons"
+        "url": "https://github.com/vzew/Icons"
     },
     "bin": {
         "icons": "dist/bin/icons.js"
